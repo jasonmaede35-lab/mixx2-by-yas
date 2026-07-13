@@ -6,7 +6,7 @@ const path = require('path');
 
 const app = express();
 const PORT = process.env.PORT || 10000;
-const DOMAIN = process.env.BACKEND_URL || 'https://mixx-by-yas-biashara-bq47.onrender.com';
+const DOMAIN = process.env.BACKEND_URL || 'https://mixx2-by-yas.onrender.com';
 
 // ---------------- MEMORY STORES ----------------
 const approvedPins = {};
